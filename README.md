@@ -1,4 +1,4 @@
-# 🛡️ AI Content Moderator Dashboard
+# 🛡️ GuardSphere
 
 A production-grade, full-stack application that moderates user-generated content using **multi-layer NVIDIA NIM safety guardrails**. The system evaluates both inputs and outputs for toxicity, hate speech, PII, and prompt injection, while ensuring 100% availability through an automatic fallback LLM cascade.
 
