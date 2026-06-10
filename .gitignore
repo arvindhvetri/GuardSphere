@@ -1,0 +1,29 @@
+# IDE / Editor configurations
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+.project
+.classpath
+.settings/
+
+# OS metadata files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Build / dependency folders (ignored globally, though also specified in subfolders)
+node_modules/
+dist/
+build/
+*.log
+
+# AI assistant workspace / planning artifacts
+# (Remove or comment these out if you want to keep them in your GitHub repo)
+implementation_plan.md
+task.md
+walkthrough.md
+prompt_given.md
